@@ -20,6 +20,7 @@ public class GatewayFilter implements Filter {
         if(!"true".equals(fromGateway)){
             httpServletResponse.setStatus(403);
             httpServletResponse.getWriter().write("{\"error\":\"Access only through API Gateway\"}");
+            System.out.println("My name is Sumit");
             return;
         }
 
